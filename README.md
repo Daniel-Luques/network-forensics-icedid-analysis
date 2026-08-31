@@ -24,7 +24,7 @@ Se realizó la investigación forense de un tráfico de red capturado (`.pcap`) 
 * **Dominio Consultado:** `qsertopinajil.com`
 * **IP Destino (Atacante/C2):** `168.100.11.226`
 
-![Solicitud HTTP en Wireshark](Cap1.jpg)
+![Solicitud HTTP en Wireshark](Cap1.png)
 
 ### 3. Artefacto Extraído y Hash SHA256
 A través de la inspección de objetos HTTP en Wireshark, se aisló un archivo comprimido entregado por el servidor externo.
