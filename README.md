@@ -35,7 +35,7 @@ Cálculo del Hash SHA256 para validación de IOCs:
 
 ![Generación del Hash SHA256 en PowerShell](Cap3.png)
 
-### 3. Artefacto Extraído y Hash SHA256
+### 4. Detalle del Artefacto
 A través de la inspección de objetos HTTP en Wireshark, se aisló un archivo comprimido entregado por el servidor externo.
 
 | Propiedad | Valor |
